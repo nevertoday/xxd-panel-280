@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 280｜Pixel Specimen: keeps the photo and reduces its subject to one small, low-resolution pixel emblem filed like a specimen — a hard-edged bitmap outline on a strict grid with few tonal steps and very little dithering, abstract enough to read as a system logo rather than pixel art — placed small on warm white, light grey or low-saturation industrial neutrals, with a single sparing signal colour from the photo (soft red, clear blue, pale green or warm yellow), a few grid lines and tiny monospace catalogue numbers, labels or parameters aligned around generous whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-280 or asks for a pixel logo specimen, bitmap emblem or digital-archaeology catalogue mark from a photo.",
+  "short_description": "像素标本：把照片主体收成档案页上一枚低分辨率、只带一点信号色的像素徽记",
+  "zh-CN": {
+    "name": "像素标本",
+    "tagline": "把照片主体收成档案页上一枚低分辨率、只亮一点信号色的像素徽记。",
+    "look": "原照片保留；主体只剩最关键的外轮廓和结构，用规则网格、硬边像素、有限色阶和极少的抖动拼成，更像一个抽象的系统标志，而不是像素插画。底色是暖白、浅灰或低饱和的工业中性色，整张图只留一处由照片转来的信号色，比如柔和红、清透蓝、淡绿或暖黄。徽记很小，周围配极少的网格、编号、分类标签和参数，用细小的等宽字严格对齐，像一张标本档案页。",
+    "traits": [
+      "低分辨率徽记",
+      "档案网格",
+      "信号色",
+      "暖白底",
+      "像素标本"
+    ],
+    "good": [
+      "轮廓简单、在低像素下仍能认出的主体：一把伞、一只鸟、一个灯泡、一枚钥匙",
+      "有一个小面积亮色的照片：红色邮筒、蓝色门、黄色雨衣",
+      "想做成科技品牌、数字档案或展览编号系统标志的照片"
+    ],
+    "poor": [
+      "靠细腻层次和质感的照片：人像特写、毛发、风景纵深",
+      "想要完整像素画、游戏画面或多图标九宫格的需求",
+      "需要温暖手绘感或丰富配色的用途"
+    ]
+  },
+  "en": {
+    "name": "Pixel Specimen",
+    "tagline": "Turns the subject of your photo into one small low-res pixel emblem with a single signal colour.",
+    "look": "Your photo stays; the subject keeps only its key outline and structure, built from a strict grid, hard-edged pixels, few tonal steps and very little dithering, so it reads as an abstract system logo rather than pixel art. The ground is warm white, light grey or a muted industrial neutral, and one signal colour taken from the photo, such as soft red, clear blue, pale green or warm yellow, appears in a single spot. The emblem is small, surrounded by a few grid lines, catalogue numbers, category labels and parameters in tiny, strictly aligned monospace type, like a specimen sheet.",
+    "traits": [
+      "Low-res emblem",
+      "Archive grid",
+      "Signal colour",
+      "Warm white ground",
+      "Pixel specimen"
+    ],
+    "good": [
+      "Simple outlines that still read at low resolution: an umbrella, a bird, a light bulb, a key",
+      "Photos with one small patch of bright colour: a red postbox, a blue door, a yellow raincoat",
+      "Photos you want as the mark of a tech brand, a digital archive or an exhibition numbering system"
+    ],
+    "poor": [
+      "Photos that depend on subtle tones and texture: close-up portraits, fur, deep landscapes",
+      "Requests for full pixel art, game screens or a grid of many icons",
+      "Uses that need a warm hand-drawn feel or a rich palette"
+    ]
+  },
+  "ja": {
+    "name": "ピクセル標本",
+    "tagline": "写真の主役を、信号色をひとつだけ灯した低解像度のピクセル徽章として、記録ページに収めます。",
+    "look": "元の写真は残し、主役はいちばん大事な輪郭と構造だけにして、厳密なグリッド、エッジの硬いピクセル、少ない階調、ごくわずかなディザで組み立てます。ドット絵というより、抽象的なシステムのロゴに近い姿です。地は温かな白、薄いグレー、彩度の低い工業的な中間色で、写真から移した信号色、たとえば柔らかな赤、澄んだ青、淡い緑、暖かな黄が一か所だけ灯ります。徽章は小さく、まわりにわずかなグリッド、番号、分類ラベル、パラメータが極小の等幅書体できっちり揃えて置かれ、標本の記録シートのように見えます。",
+    "traits": [
+      "低解像度の徽章",
+      "アーカイブのグリッド",
+      "信号色",
+      "温かな白地",
+      "ピクセル標本"
+    ],
+    "good": [
+      "低解像度でも見分けられる単純な輪郭：傘、鳥、電球、鍵",
+      "小さな面積に鮮やかな色がある写真：赤いポスト、青い扉、黄色いレインコート",
+      "テックブランド、デジタルアーカイブ、展示の番号体系のマークにしたい写真"
+    ],
+    "poor": [
+      "繊細な階調や質感が大事な写真：顔のアップ、毛並み、奥行きのある風景",
+      "本格的なドット絵、ゲーム画面、たくさんのアイコンを並べたグリッドを求める場合",
+      "温かい手描き感や豊かな配色が必要な用途"
+    ]
+  },
+  "ko": {
+    "name": "픽셀 표본",
+    "tagline": "사진 속 주인공을 신호색 하나만 켜진 저해상도 픽셀 휘장으로 기록 페이지에 담습니다.",
+    "look": "원본 사진은 남기고, 주인공은 핵심 윤곽과 구조만 남겨 엄격한 그리드, 각진 픽셀, 적은 계조, 아주 약간의 디더링으로 만듭니다. 픽셀 아트라기보다 추상적인 시스템 로고에 가깝습니다. 바탕은 따뜻한 흰색, 연회색, 채도 낮은 산업적 중성색이고, 사진에서 옮긴 신호색, 예컨대 부드러운 빨강, 맑은 파랑, 연초록, 따뜻한 노랑이 한 군데에만 켜집니다. 휘장은 작고, 주변에 약간의 그리드, 번호, 분류 라벨, 파라미터가 아주 작은 고정폭 서체로 엄격하게 정렬되어 표본 기록지처럼 보입니다.",
+    "traits": [
+      "저해상도 휘장",
+      "아카이브 그리드",
+      "신호색",
+      "따뜻한 흰 바탕",
+      "픽셀 표본"
+    ],
+    "good": [
+      "저해상도에서도 알아볼 수 있는 단순한 윤곽: 우산, 새, 전구, 열쇠",
+      "작은 면적에 선명한 색이 있는 사진: 빨간 우체통, 파란 문, 노란 우비",
+      "테크 브랜드, 디지털 아카이브, 전시 번호 체계의 마크로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "섬세한 계조와 질감이 중요한 사진: 얼굴 클로즈업, 털, 깊이 있는 풍경",
+      "완전한 픽셀 아트, 게임 화면, 아이콘 여러 개를 늘어놓은 그리드를 원하는 경우",
+      "따뜻한 손그림 느낌이나 풍부한 색이 필요한 용도"
+    ]
+  },
+  "ar": {
+    "name": "عيّنة البكسل",
+    "tagline": "يختصر العنصر الرئيسي في صورتك في شارة بكسل صغيرة منخفضة الدقة على صفحة أرشيف، بلون إشارة واحد.",
+    "look": "تبقى صورتك، ولا يبقى من العنصر إلا خطه الخارجي وبنيته الأساسية، مبنيين من شبكة صارمة وبكسلات حادة الحواف ودرجات لونية قليلة وتنقيط ضئيل جداً، فيبدو شعاراً مجرّداً لنظام ما لا رسماً بالبكسل. الخلفية بيضاء دافئة أو رمادية فاتحة أو بلون محايد صناعي خافت، ويظهر لون إشارة واحد من الصورة، كالأحمر الناعم أو الأزرق الصافي أو الأخضر الفاتح أو الأصفر الدافئ، في موضع واحد فقط. الشارة صغيرة، تحيط بها خطوط شبكية قليلة وأرقام فهرسة وتصنيفات ومعاملات بخط صغير ثابت العرض محاذاته دقيقة، كأنها ورقة عيّنات.",
+    "traits": [
+      "شارة منخفضة الدقة",
+      "شبكة أرشيفية",
+      "لون إشارة",
+      "خلفية بيضاء دافئة",
+      "عيّنة بكسل"
+    ],
+    "good": [
+      "خطوط خارجية بسيطة تُقرأ حتى بدقة منخفضة: مظلة، طائر، مصباح، مفتاح",
+      "صور فيها بقعة صغيرة من لون زاهٍ: صندوق بريد أحمر، باب أزرق، معطف مطر أصفر",
+      "صور تريدها علامة لشركة تقنية أو أرشيف رقمي أو نظام ترقيم لمعرض"
+    ],
+    "poor": [
+      "صور تعتمد على تدرجات وملمس دقيق: صور الوجوه القريبة، الفرو، المناظر العميقة",
+      "طلب رسم بكسل كامل أو شاشات ألعاب أو شبكة من أيقونات كثيرة",
+      "استخدامات تحتاج دفء الرسم اليدوي أو ألواناً غنية"
+    ]
+  }
+}

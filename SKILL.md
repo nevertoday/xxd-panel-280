@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-280
-description: "Create XXD Panel 280 raster artwork: a faithful photograph paired with one small low-resolution pixel logo on a warm archival field, with one scarce accent. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-280 or asks for this 像素标本 style."
+description: "XXD Panel 280｜Pixel Specimen: keeps the photo and reduces its subject to one small, low-resolution pixel emblem filed like a specimen — a hard-edged bitmap outline on a strict grid with few tonal steps and very little dithering, abstract enough to read as a system logo rather than pixel art — placed small on warm white, light grey or low-saturation industrial neutrals, with a single sparing signal colour from the photo (soft red, clear blue, pale green or warm yellow), a few grid lines and tiny monospace catalogue numbers, labels or parameters aligned around generous whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-280 or asks for a pixel logo specimen, bitmap emblem or digital-archaeology catalogue mark from a photo."
 ---
 
 # XXD Panel 280
