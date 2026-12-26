@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 280"
-  short_description: "像素标本：把照片主体收成档案页上一枚低分辨率、只带一点信号色的像素徽记"
+  short_description: "小像素徽章·瑞士网格·测量记录单：把照片主体收成档案页上一枚低分辨率、只带一点信号色的像素徽记"
   default_prompt: "Use $xxd-panel-280 to turn my photo into Pixel Specimen artwork."

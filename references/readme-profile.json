@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 280｜Pixel Specimen: keeps the photo and reduces its subject to one small, low-resolution pixel emblem filed like a specimen — a hard-edged bitmap outline on a strict grid with few tonal steps and very little dithering, abstract enough to read as a system logo rather than pixel art — placed small on warm white, light grey or low-saturation industrial neutrals, with a single sparing signal colour from the photo (soft red, clear blue, pale green or warm yellow), a few grid lines and tiny monospace catalogue numbers, labels or parameters aligned around generous whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-280 or asks for a pixel logo specimen, bitmap emblem or digital-archaeology catalogue mark from a photo.",
-  "short_description": "像素标本：把照片主体收成档案页上一枚低分辨率、只带一点信号色的像素徽记",
+  "short_description": "小像素徽章·瑞士网格·测量记录单：把照片主体收成档案页上一枚低分辨率、只带一点信号色的像素徽记",
   "zh-CN": {
-    "name": "像素标本",
+    "name": "小像素徽章·瑞士网格·测量记录单",
+    "old_name": "像素标本",
+    "open": "像科考站给万物盖的电子戳：峡湾和寿司卷落在细网格里，只剩邮票大的像素标，旁边排着准星和色卡。",
+    "points": [
+      {
+        "title": "冷铁罐底下亮着电源灯",
+        "text": "黄昏筒仓那张，三座铁罐连同中间高塔，全用冷灰蓝和银白方块拼成。只有左侧罐底嵌着几格暖黄，冷暖一撞，整座钢铁家伙就像通上了电的机器，底下正亮着一颗小电源灯。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "像素格比照片还清楚",
+        "text": "麦田收割机那张，上半张慢门把车身拖成一团绿影。下半张用硬边方格拼出左侧橙红割台、橄榄绿车身，车尾散着浅沙色碎点当扬尘，低像素反倒比照片还清楚，一眼就能认出这是台车。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "反过来想：把细网格、十字准星、等宽编号和色卡拿掉，再让像素铺满画幅，剩下的就只是普通低像素图。把主体缩成孤立小符号，配上这组参数归档，档案味才立得住。",
+    "trick_prompt": "暖白底档案页，将主体压缩为居中的小尺寸硬边像素符号，删掉背景，仅提少量主题色；四周留大空白，配细网格、十字准星、等宽编号和色卡。",
+    "when": "路边的铁塔和谷仓、满桌吃食，或慢门拍糊的车影，都能压成这枚小标。",
     "tagline": "把照片主体收成档案页上一枚低分辨率、只亮一点信号色的像素徽记。",
     "look": "原照片保留；主体只剩最关键的外轮廓和结构，用规则网格、硬边像素、有限色阶和极少的抖动拼成，更像一个抽象的系统标志，而不是像素插画。底色是暖白、浅灰或低饱和的工业中性色，整张图只留一处由照片转来的信号色，比如柔和红、清透蓝、淡绿或暖黄。徽记很小，周围配极少的网格、编号、分类标签和参数，用细小的等宽字严格对齐，像一张标本档案页。",
     "traits": [
