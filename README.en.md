@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 280｜Pixel Specimen
+# XXD Panel 280｜Tiny Pixel Badge · Swiss Grid · Survey Record
 
 **Turns the subject of your photo into one small low-res pixel emblem with a single signal colour.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's like an electronic stamp a scientific field station puts on all kinds of things: fjords and sushi rolls sit inside a fine grid, reduced to postage-stamp-sized pixel marks, with registration crosses and a colour swatch beside them.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="A power light beneath the cold steel silos"><br><strong>A power light beneath the cold steel silos</strong><br>In the dusk silos image, three steel silos and the tall tower between them are built entirely from cool grey-blue and silver-white squares. Only the bottom of the left-hand silo glows with a few warm yellow squares. That clash of warm and cool makes the whole steel structure look like a machine switched on, with a tiny power light shining below.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="The pixel image is clearer than the photo"><br><strong>The pixel image is clearer than the photo</strong><br>In the wheat-field harvester image, a slow shutter blurs the vehicle into a smear of green in the upper half. In the lower half, hard-edged squares pick out the orange-red header on the left and the olive-green body, with pale sand-coloured flecks trailing behind as dust. The low-resolution version is somehow clearer than the photo: you can tell at a glance that it's a vehicle.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Think in reverse: take away the fine grid, registration crosses, monospaced ID numbers and colour swatch, then let the pixels fill the frame. What's left is just an ordinary low-resolution image. Shrink the subject to an isolated little symbol, then pair it with this set of archival details to make it feel like a survey record.
+
+Copy this line:
+
+> Warm-white archival sheet, the subject reduced to a small centred hard-edged pixel symbol, background removed, only a few theme colours; generous blank space around it, with a fine grid, registration crosses, monospaced numbers and a colour swatch.
+
+**When to use it:** Roadside steel towers and grain silos, a table full of food, or a car blurred by a slow shutter can all be reduced to this little badge.
+
+**Formerly:** Pixel Specimen<br>**Keywords:** Low-res emblem · Archive grid · Signal colour · Warm white ground · Pixel specimen
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 280 prompt.
 
-- **What it looks like:** Your photo stays; the subject keeps only its key outline and structure, built from a strict grid, hard-edged pixels, few tonal steps and very little dithering, so it reads as an abstract system logo rather than pixel art. The ground is warm white, light grey or a muted industrial neutral, and one signal colour taken from the photo, such as soft red, clear blue, pale green or warm yellow, appears in a single spot. The emblem is small, surrounded by a few grid lines, catalogue numbers, category labels and parameters in tiny, strictly aligned monospace type, like a specimen sheet.
-- **Keywords:** Low-res emblem · Archive grid · Signal colour · Warm white ground · Pixel specimen
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

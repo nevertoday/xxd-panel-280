@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 280｜Pixel Specimen: keeps the photo and reduces its subject to one small, low-resolution pixel emblem filed like a specimen — a hard-edged bitmap outline on a strict grid with few tonal steps and very little dithering, abstract enough to read as a system logo rather than pixel art — placed small on warm white, light grey or low-saturation industrial neutrals, with a single sparing signal colour from the photo (soft red, clear blue, pale green or warm yellow), a few grid lines and tiny monospace catalogue numbers, labels or parameters aligned around generous whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-280 or asks for a pixel logo specimen, bitmap emblem or digital-archaeology catalogue mark from a photo.",
+  "skill_description": "XXD Panel 280｜Tiny Pixel Badge · Swiss Grid · Survey Record: keeps the photo and reduces its subject to one small, low-resolution pixel emblem filed like a specimen — a hard-edged bitmap outline on a strict grid with few tonal steps and very little dithering, abstract enough to read as a system logo rather than pixel art — placed small on warm white, light grey or low-saturation industrial neutrals, with a single sparing signal colour from the photo (soft red, clear blue, pale green or warm yellow), a few grid lines and tiny monospace catalogue numbers, labels or parameters aligned around generous whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-280 or asks for a pixel logo specimen, bitmap emblem or digital-archaeology catalogue mark from a photo. Formerly Pixel Specimen.",
   "short_description": "小像素徽章·瑞士网格·测量记录单：把照片主体收成档案页上一枚低分辨率、只带一点信号色的像素徽记",
   "zh-CN": {
     "name": "小像素徽章·瑞士网格·测量记录单",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Pixel Specimen",
+    "name": "Tiny Pixel Badge · Swiss Grid · Survey Record",
+    "old_name": "Pixel Specimen",
+    "open": "It's like an electronic stamp a scientific field station puts on all kinds of things: fjords and sushi rolls sit inside a fine grid, reduced to postage-stamp-sized pixel marks, with registration crosses and a colour swatch beside them.",
+    "points": [
+      {
+        "title": "A power light beneath the cold steel silos",
+        "text": "In the dusk silos image, three steel silos and the tall tower between them are built entirely from cool grey-blue and silver-white squares. Only the bottom of the left-hand silo glows with a few warm yellow squares. That clash of warm and cool makes the whole steel structure look like a machine switched on, with a tiny power light shining below.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "The pixel image is clearer than the photo",
+        "text": "In the wheat-field harvester image, a slow shutter blurs the vehicle into a smear of green in the upper half. In the lower half, hard-edged squares pick out the orange-red header on the left and the olive-green body, with pale sand-coloured flecks trailing behind as dust. The low-resolution version is somehow clearer than the photo: you can tell at a glance that it's a vehicle.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "Think in reverse: take away the fine grid, registration crosses, monospaced ID numbers and colour swatch, then let the pixels fill the frame. What's left is just an ordinary low-resolution image. Shrink the subject to an isolated little symbol, then pair it with this set of archival details to make it feel like a survey record.",
+    "trick_prompt": "Warm-white archival sheet, the subject reduced to a small centred hard-edged pixel symbol, background removed, only a few theme colours; generous blank space around it, with a fine grid, registration crosses, monospaced numbers and a colour swatch.",
+    "when": "Roadside steel towers and grain silos, a table full of food, or a car blurred by a slow shutter can all be reduced to this little badge.",
     "tagline": "Turns the subject of your photo into one small low-res pixel emblem with a single signal colour.",
     "look": "Your photo stays; the subject keeps only its key outline and structure, built from a strict grid, hard-edged pixels, few tonal steps and very little dithering, so it reads as an abstract system logo rather than pixel art. The ground is warm white, light grey or a muted industrial neutral, and one signal colour taken from the photo, such as soft red, clear blue, pale green or warm yellow, appears in a single spot. The emblem is small, surrounded by a few grid lines, catalogue numbers, category labels and parameters in tiny, strictly aligned monospace type, like a specimen sheet.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "ピクセル標本",
-    "tagline": "写真の主役を、信号色をひとつだけ灯した低解像度のピクセル徽章として、記録ページに収めます。",
+    "name": "小さなピクセルバッジ・スイスグリッド・測定記録票",
+    "old_name": "ピクセル標本",
+    "open": "まるで、科学調査基地があらゆるものに押す電子スタンプです。フィヨルドも巻き寿司も細かなグリッドに収まり、切手ほどのピクセルマークだけが残り、脇には照準マークとカラーチャートが並びます。",
+    "points": [
+      {
+        "title": "冷たい鉄のタンクの下で光る電源ランプ",
+        "text": "夕暮れの穀物サイロの絵では、3基の穀物サイロと中央の高塔が、冷たい灰青色と銀白色の四角で組み立てられています。左側のサイロの底にだけ、暖かな黄色のマスがいくつかはめ込まれています。寒色と暖色がぶつかることで、鋼鉄の設備全体が通電した機械のように見え、下には小さな電源ランプが光っています。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "写真よりくっきり見えるピクセル",
+        "text": "麦畑の収穫機の絵では、上半分の元の写真で、スローシャッターによって車体が緑の影のかたまりに引き伸ばされています。下半分はエッジのくっきりした四角形で組み立てられ、左側のオレンジがかった赤い刈り取り部と、オリーブグリーンの車体が描かれています。車体の後方には、淡い砂色の小さな点がほこりとして散っています。低解像度なのに写真よりかえってくっきりしていて、ひと目で車だとわかります。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "逆から考えてみます。細かなグリッド、十字の照準マーク、等幅フォントの番号、カラーチャートを取り除き、ピクセルを画面いっぱいに広げると、残るのは普通の低解像度画像だけです。モチーフを小さな独立した記号に縮め、このパラメータ一式とともに記録すると、アーカイブらしい雰囲気が出ます。",
+    "trick_prompt": "暖かみのある白い背景の記録ページ。モチーフを中央の小さなハードエッジのピクセル記号に縮小し、背景を削除して、テーマカラーを少しだけ使う。周囲に大きな余白を取り、細かなグリッド、十字の照準マーク、等幅フォントの番号、カラーチャートを添える。",
+    "when": "道端の鉄塔や穀物サイロ、テーブルいっぱいの料理、スローシャッターでぶれて写った車の影も、この小さなマークにまとめられます。",
+    "tagline": "写真の主役を、記録ページに収まる小さな低解像度のピクセルバッジにまとめ、信号色をひとつだけ灯します。",
     "look": "元の写真は残し、主役はいちばん大事な輪郭と構造だけにして、厳密なグリッド、エッジの硬いピクセル、少ない階調、ごくわずかなディザで組み立てます。ドット絵というより、抽象的なシステムのロゴに近い姿です。地は温かな白、薄いグレー、彩度の低い工業的な中間色で、写真から移した信号色、たとえば柔らかな赤、澄んだ青、淡い緑、暖かな黄が一か所だけ灯ります。徽章は小さく、まわりにわずかなグリッド、番号、分類ラベル、パラメータが極小の等幅書体できっちり揃えて置かれ、標本の記録シートのように見えます。",
     "traits": [
-      "低解像度の徽章",
-      "アーカイブのグリッド",
+      "低解像度のバッジ",
+      "記録用グリッド",
       "信号色",
-      "温かな白地",
+      "暖かみのある白地",
       "ピクセル標本"
     ],
     "good": [
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "픽셀 표본",
-    "tagline": "사진 속 주인공을 신호색 하나만 켜진 저해상도 픽셀 휘장으로 기록 페이지에 담습니다.",
+    "name": "작은 픽셀 배지 · 스위스 그리드 · 측정 기록지",
+    "old_name": "픽셀 표본",
+    "open": "과학 관측소가 온갖 것에 찍는 전자 도장 같아요. 피오르드와 초밥 롤이 가느다란 격자 안에 들어가 우표만 한 픽셀 표식으로 남고, 옆에는 십자 조준선과 색상표가 놓여 있어요.",
+    "points": [
+      {
+        "title": "차가운 철제 통 아래 켜진 전원등",
+        "text": "해 질 녘 곡물 사일로 그림에서는 금속 사일로 세 개와 가운데 높은 탑을 차가운 회청색과 은백색 네모로 만들었어요. 왼쪽 사일로 아랫부분에만 따뜻한 노란색 칸이 몇 개 박혀 있어요. 차갑고 따뜻한 색이 부딪치니 철제 사일로가 전원이 들어온 기계처럼 보여요. 아래쪽에 작은 전원등 하나가 켜진 것 같아요.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "픽셀 칸이 사진보다 또렷해요",
+        "text": "밀밭 수확기 그림 위쪽에서는 느린 셔터로 차체가 초록빛 덩어리처럼 번졌어요. 아래쪽은 또렷한 네모 격자로 왼쪽의 주황빛 빨간 수확 장치와 올리브색 차체를 만들고, 차 뒤에는 옅은 모래색 점을 흩뿌려 먼지를 나타냈어요. 픽셀 수가 적은데도 사진보다 선명해서, 한눈에 수확기인 걸 알아볼 수 있어요.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "거꾸로 생각해 보세요. 가느다란 격자, 십자 조준선, 고정폭 글꼴로 쓴 번호, 색상표를 빼고 픽셀로 화면을 가득 채우면 평범한 저해상도 그림만 남아요. 주인공을 작고 고립된 기호로 줄이고 이런 기록용 요소를 곁들여야 기록물 같은 분위기가 살아나요.",
+    "trick_prompt": "따뜻한 흰색 바탕의 기록 페이지, 주인공을 가운데에 작은 크기의 하드 에지 픽셀 기호로 축소, 배경 삭제, 주제색 몇 가지만 사용, 사방에 넓은 여백, 가느다란 격자와 십자 조준선, 고정폭 글꼴로 쓴 번호, 색상표 배치",
+    "when": "길가의 철탑과 곡물 사일로, 한 상 가득 차린 음식, 또는 느린 셔터에 흐릿해진 자동차의 모습도 이 작은 표식으로 압축할 수 있어요.",
+    "tagline": "사진의 주인공을 기록 페이지 위에 신호색 하나만 살짝 밝힌 저해상도 픽셀 배지로 담아요.",
     "look": "원본 사진은 남기고, 주인공은 핵심 윤곽과 구조만 남겨 엄격한 그리드, 각진 픽셀, 적은 계조, 아주 약간의 디더링으로 만듭니다. 픽셀 아트라기보다 추상적인 시스템 로고에 가깝습니다. 바탕은 따뜻한 흰색, 연회색, 채도 낮은 산업적 중성색이고, 사진에서 옮긴 신호색, 예컨대 부드러운 빨강, 맑은 파랑, 연초록, 따뜻한 노랑이 한 군데에만 켜집니다. 휘장은 작고, 주변에 약간의 그리드, 번호, 분류 라벨, 파라미터가 아주 작은 고정폭 서체로 엄격하게 정렬되어 표본 기록지처럼 보입니다.",
     "traits": [
-      "저해상도 휘장",
-      "아카이브 그리드",
+      "저해상도 배지",
+      "기록 격자",
       "신호색",
-      "따뜻한 흰 바탕",
+      "따뜻한 흰색 바탕",
       "픽셀 표본"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "عيّنة البكسل",
-    "tagline": "يختصر العنصر الرئيسي في صورتك في شارة بكسل صغيرة منخفضة الدقة على صفحة أرشيف، بلون إشارة واحد.",
+    "name": "شارة بكسلية صغيرة · شبكة سويسرية · ورقة تسجيل القياسات",
+    "old_name": "عيّنة البكسل",
+    "open": "كأنها ختم إلكتروني تضعه محطة أبحاث على الأشياء كلها: تظهر الفيوردات ولفائف السوشي داخل شبكة دقيقة، ولا يبقى منهما سوى رمز بكسلي بحجم طابع بريدي، وإلى جواره علامات تصويب وبطاقة ألوان.",
+    "points": [
+      {
+        "title": "ضوء مؤشر الطاقة أسفل خزان بارد",
+        "text": "في صورة الصوامع عند الغروب، صُنعت الخزانات المعدنية الثلاثة والبرج العالي في الوسط كلها من مربعات رمادية مزرقة باردة وفضية بيضاء. وحده أسفل الخزان الأيسر تتخلله مربعات قليلة بلون أصفر دافئ. وبفضل التباين بين اللونين الدافئ والبارد، تبدو الكتلة الفولاذية كأنها آلة وُصلت بالكهرباء، وفي أسفلها ضوء مؤشر صغير للطاقة.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "شبكة البكسل أوضح من الصورة",
+        "text": "في النصف العلوي من صورة آلة حصاد القمح، يحوّل التعريض الطويل جسم الآلة إلى كتلة خضراء مطموسة. أما النصف السفلي فيركّبها بمربعات حادة الحواف: منصة القطع البرتقالية الحمراء على اليسار، والجسم الأخضر الزيتوني، ونقاط رملية فاتحة متناثرة خلفها كأنها غبار. رغم انخفاض عدد البكسلات، تبدو الآلة أوضح من الصورة، ويمكن تمييزها من النظرة الأولى.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "فكّر بالعكس: أزل الشبكة الدقيقة وعلامات التصويب المتقاطعة وأرقام الترقيم المتساوية العرض وبطاقة الألوان، ثم مدّ البكسلات على كامل مساحة الصورة؛ لن يبقى سوى صورة عادية منخفضة الدقة. صغّر العنصر الرئيسي إلى رمز صغير منفرد، وأرفق به هذه المعلمات الأرشيفية، فتترسخ بذلك أجواء الأرشيف.",
+    "trick_prompt": "صفحة أرشيفية بخلفية بيضاء دافئة، يُختزل فيها العنصر الرئيسي إلى رمز بكسلي صغير متمركز ذي حواف حادة، مع حذف الخلفية والاكتفاء بعدد قليل من ألوانه المميزة؛ اترك فراغاً واسعاً حوله، وتحيط به شبكة دقيقة وعلامات تصويب متقاطعة وأرقام ترقيم متساوية العرض وبطاقة ألوان.",
+    "when": "يمكن اختزال برج حديدي وصومعة حبوب على جانب الطريق، أو مائدة عامرة بالطعام، أو أثر مركبة مطموس بالتعريض الطويل، إلى هذه الشارة الصغيرة.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى شارة بكسلية صغيرة منخفضة الدقة، مع لمسة من لون إشارة على صفحة أرشيف.",
     "look": "تبقى صورتك، ولا يبقى من العنصر إلا خطه الخارجي وبنيته الأساسية، مبنيين من شبكة صارمة وبكسلات حادة الحواف ودرجات لونية قليلة وتنقيط ضئيل جداً، فيبدو شعاراً مجرّداً لنظام ما لا رسماً بالبكسل. الخلفية بيضاء دافئة أو رمادية فاتحة أو بلون محايد صناعي خافت، ويظهر لون إشارة واحد من الصورة، كالأحمر الناعم أو الأزرق الصافي أو الأخضر الفاتح أو الأصفر الدافئ، في موضع واحد فقط. الشارة صغيرة، تحيط بها خطوط شبكية قليلة وأرقام فهرسة وتصنيفات ومعاملات بخط صغير ثابت العرض محاذاته دقيقة، كأنها ورقة عيّنات.",
     "traits": [
       "شارة منخفضة الدقة",
       "شبكة أرشيفية",
       "لون إشارة",
       "خلفية بيضاء دافئة",
-      "عيّنة بكسل"
+      "عينة بكسلية"
     ],
     "good": [
       "خطوط خارجية بسيطة تُقرأ حتى بدقة منخفضة: مظلة، طائر، مصباح، مفتاح",
