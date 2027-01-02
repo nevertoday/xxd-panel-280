@@ -1,22 +1,22 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。
+Please turn each photo I upload into a separate, independent high-end design poster. Do not combine multiple photos; output each photo separately. Use an overall 3:4 portrait composition, with the upper and lower areas strictly equal in height in a 1:1 ratio, each occupying 50% of the image.
 
-上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术摄影和独立出版物质感。为适配画幅，可以自然扩展环境背景，但不得拉伸、扭曲或改变主体。
+Keep the original photo in the upper part, preserving the subject's structure, realistic texture, natural light and shadow, and original colour mood. Apply only subtle, refined colour grading so that it has the feel of art photography and an independent publication. To fit the aspect ratio, you may naturally extend the environmental background, but do not stretch, distort or alter the subject.
 
-下半部分提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，不要复制完整场景，而是将主体压缩、抽象为一个**小尺度、类似 logo / emblem 的像素符号**。只保留最能代表原物身份的核心特征，通过几何化、像素化、模块化与符号化重构，将现实对象转化为一个来自未知数字系统的抽象标识，而不是普通插画或完整图标。
+In the lower part, extract the **subject, outline, structure, pose and narrative relationships** that are most distinctive in the photo. Do not copy the complete scene; instead, compress and abstract the subject into a **small pixel symbol resembling a logo or emblem**. Keep only the core features that best represent the identity of the original object. Reconstruct it through geometric, pixelated, modular and symbolic simplification, turning the real-world object into an abstract mark from an unknown digital system, rather than an ordinary illustration or complete icon.
 
-画面采用 **bitmap iconography、pixel logo specimen、Swiss modular grid、retro-computing visual language** 的视觉语言。下半部分的核心不是丰富叙事，而是建立一种**理性系统中的小型信号物**：主体像一个被归档、被编号、被收录的低分辨率视觉标本，具有严格边界、低像素精度、清晰几何秩序和高度概括的识别性。它应更接近抽象 logo、技术徽记、系统符号或图形标识，而不是普通像素插画。
+Use the visual language of **bitmap iconography, pixel logo specimen, Swiss modular grid, and retro-computing visual language**. The focus of the lower part is not rich storytelling, but establishing **a small signal object within a rational system**: the subject should feel like a low-resolution visual specimen that has been archived, numbered and catalogued, with strict boundaries, low pixel resolution, clear geometric order and highly distilled recognisability. It should feel closer to an abstract logo, technical badge, system symbol or graphic mark than to an ordinary pixel illustration.
 
-构图强调**小主体 + 大留白 + 强秩序**。主体应保持较小尺度，安静地置于下半部分的大面积留白之中，可居中或依照版式略微偏移；周围辅以极少量网格、编号、参数、分类标签或微型说明，让画面呈现 specimen sheet / archival catalog 的档案感。不要做满版九宫格，不要堆很多图标，而是让一个小小的抽象像素 logo 成为唯一视觉信号。
+Emphasise **a small subject + generous blank space + strong order** in the composition. Keep the subject relatively small, placed quietly within the large area of blank space in the lower part; it may be centred or shifted slightly according to the layout. Add only a very small number of grid elements, numbers, parameters, classification labels or tiny notes around it, giving the image the archival feel of a specimen sheet / archival catalogue. Do not fill the page with a nine-square grid or pile up many icons. Let one tiny abstract pixel logo be the only visual signal.
 
-像素造型必须具有**低分辨率中的高概括性**。使用规则网格、硬边像素轮廓、有限色阶和极少量 dithering，提炼出最关键的外轮廓与结构关系。可以适度保留主体的象征特征，但必须删掉次要细节，让它看起来像一个被高度压缩后的系统符号：陌生、克制、安静，却仍然一眼能感到与上方照片有关。
+The pixel form must have **a high level of abstraction at low resolution**. Use a regular grid, a crisp, hard-edged pixel outline, a limited colour range and very little dithering to distil the most important outer contour and structural relationships. You may retain some of the subject's symbolic features, but remove secondary details so it looks like a highly compressed system symbol: unfamiliar, restrained and quiet, yet still immediately connected to the photo above.
 
-配色从上方照片中提取最具辨识度的颜色重新调制，而不是平均复制。整体以下半部分的系统气质为主，采用**暖白、浅灰、低饱和工业中性色**作为背景和基础层级，仅保留极少量由原图转化而来的主题色作为信号色。强调色必须稀少而准确，可呈现为柔和红、清透蓝、淡绿、暖黄等压缩后的 semantic accent，用来表达 active state、selected item 或 subtle signal。遵循 **accent color economy**：颜色越少，越显珍贵。
+Extract and remix the most distinctive colours from the photo above rather than copying them evenly. Let the system mood of the lower part lead overall, using **warm white, light grey and low-saturation industrial neutrals** for the background and base hierarchy, and retaining only a very small amount of theme colour transformed from the original image as signal colour. Accent colours must be sparse and precise, and may appear as soft red, clear blue, pale green or warm yellow, as semantically distilled accent colours, to express an active state, a selected item or a subtle signal. Follow **accent colour economy**: the fewer the colours, the more precious they appear.
 
-文字不是标题，而是系统信息的一部分。根据主体身份、地点、状态或象征意义，自由生成极少量编号、名称、分类标签、参数或微型注释。字体使用**细小、克制、具有技术档案感的等宽字体或微型编辑字体**，与网格、logo 和留白形成严格对齐关系，营造 calm but uncanny、clinical yet nostalgic 的数字考古气质。
+Text is not a title, but part of the system information. Freely generate a very small amount of numbering, names, classification labels, parameters or tiny annotations based on the subject's identity, location, status or symbolic meaning. Use **small, restrained type with a technical archival feel, either monospaced or micro-editorial**, aligned precisely with the grid, logo and blank space, to create a mood of digital archaeology that is calm but uncanny, clinical yet nostalgic.
 
-整体气质应呈现：
+The overall mood should convey:
 **quiet technological minimalism × digital archaeology × specimen aesthetics × abstract pixel logo system**
 
-最终效果不是把照片简单像素化，而是从照片中提炼一个独立成立的抽象信号标识；即使原始照片普通，也能通过语义压缩、几何抽象、系统秩序与极少量信号色，衍生出一个安静、克制、神秘、具有收藏感的小型视觉 logo。
+The final result should not simply pixelate the photo, but distil from it an independent abstract signal mark. Even if the original photo is ordinary, use semantic compression, geometric abstraction, system order and a very small amount of signal colour to derive a quiet, restrained, mysterious small visual logo with a collectible quality.
 
-避免完整场景再现、普通像素插画、游戏UI感、复杂界面、过多图标、随机噪点、廉价科技风、模板化九宫格和过度复古效果。
+Avoid recreating the complete scene, ordinary pixel illustrations, a game UI feel, complex interfaces, too many icons, random noise, cheap-looking technology aesthetics, templated nine-square grids and excessively retro effects.
